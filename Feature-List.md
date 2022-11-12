@@ -1,31 +1,38 @@
-Feature 1:
+# Feature 1:
 
-Create:
+   - Create:
 
-Showcase error handling for failed cases.
-Successfully create item (whatever it is your website does).
-Read:
+     - Showcase error handling for failed cases.
+     - Successfully create item (whatever it is your website does).
 
-Previously created item should now be visible somewhere. Showcase this.
-Update:
+   - Read:
 
-Successfully update item.
+     - Previously created item should now be visible somewhere. Showcase this.
 
-Showcase item being changed.
+   - Update:
 
-Delete:
+     - Successfully update item.
 
-Delete item successfully.
+     - Showcase item being changed.
 
-NOTE: You may want to wait to do this if your second Feature depends on this first feature. You may circle back to this and showcase Delete for both features at the same time. This will speed up your presentation significantly.
+   - Delete:
 
-Successfully showcase item is no longer present.
+     - Delete item successfully.
 
-This INCLUDES scenarios where it should cascade Delete (i.e., Delete a "Spot" that has "Reviews/Bookings", now those should also have been deleted.
+     - NOTE: You may want to wait to do this if your second Feature depends on
+       this first feature. You may circle back to this and showcase Delete for
+       both features at the same time. This will speed up your presentation
+       significantly.
 
-Feature 2:
+     - Successfully showcase item is no longer present.
 
-Repeat all steps for Feature 1, but no Update.
+     - This INCLUDES scenarios where it should cascade Delete (i.e., Delete a
+       "Spot" that has "Reviews/Bookings", now those should also have been
+       deleted.
 
-Note, you may want to create TWO items. One to showcase individual Delete. Another to let your Feature 2 cascade Delete (if applicable).
+# Feature 2:
 
+   - Repeat all steps for Feature 1, but no Update.
+
+   - Note, you may want to create TWO items. One to showcase individual Delete.
+     Another to let your Feature 2 cascade Delete (if applicable).
