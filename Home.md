@@ -1,4 +1,4 @@
-Welcome to the AirBnB-clone wiki!
+
 
 # API Documentation
 # Database Schema
