@@ -1,1 +1,3 @@
-Redux Store Shape
+#Redux Store Shape
+
+store: {
