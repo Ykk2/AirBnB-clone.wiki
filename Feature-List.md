@@ -1,13 +1,13 @@
-# Feature 1:
+# Feature 1: Spots
 
    - Create:
 
-     - Showcase error handling for failed cases.
-     - Successfully create item (whatever it is your website does).
+     - Create a spot to host with relevant details and a preview image
+     - Provide error handling by presenting to the user an intuitive message.
 
    - Read:
 
-     - Previously created item should now be visible somewhere. Showcase this.
+     - 
 
    - Update:
 
@@ -30,7 +30,7 @@
        "Spot" that has "Reviews/Bookings", now those should also have been
        deleted.
 
-# Feature 2:
+# Feature 2: Reviews
 
    - Repeat all steps for Feature 1, but no Update.
 
