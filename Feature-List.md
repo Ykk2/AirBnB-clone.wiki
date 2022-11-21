@@ -7,32 +7,37 @@
 
    - Read:
 
-     - 
+     - Provide routes for users where they can view listings and individual listings.
+     - Allows users that aren't logged in to still view the site. 
 
    - Update:
 
-     - Successfully update item.
-
-     - Showcase item being changed.
+     - Provides a form for the user to update an existing spot.
+     - Provides error handling similar to when a spot is first hosted. 
 
    - Delete:
 
-     - Delete item successfully.
-
-     - NOTE: You may want to wait to do this if your second Feature depends on
-       this first feature. You may circle back to this and showcase Delete for
-       both features at the same time. This will speed up your presentation
-       significantly.
-
-     - Successfully showcase item is no longer present.
-
-     - This INCLUDES scenarios where it should cascade Delete (i.e., Delete a
-       "Spot" that has "Reviews/Bookings", now those should also have been
-       deleted.
+     - Delete an existing spot. 
+     - Prevents a user from being able to delete a spot if the user is not the owner.
 
 # Feature 2: Reviews
 
-   - Repeat all steps for Feature 1, but no Update.
+   - Create:
 
-   - Note, you may want to create TWO items. One to showcase individual Delete.
-     Another to let your Feature 2 cascade Delete (if applicable).
+     - Create a review to a spot that the user did not host.
+     - Prevent user from leaving a review for a spot they already reviewed.
+     - Provide error messages intuitive to the user when form requirements are not met. 
+
+   - Read:
+
+     - Allows all users to view reviews for a spot.
+
+   - Update:
+
+     - Provides the user with ability to edit their existing review.
+     - Provides error handling similar to when a review is first created. 
+
+   - Delete:
+
+     - Delete an existing review. 
+     - Prevents a user from being able to delete a review if the user is not the owner.
