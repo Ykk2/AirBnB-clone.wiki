@@ -41,3 +41,19 @@
 
      - Delete an existing review. 
      - Prevents a user from being able to delete a review if the user is not the owner.
+
+# Feature 3: Bookings
+
+   - Create:
+
+     - Create a booking for a specified date in the future that is already not booked.
+
+   - Read:
+
+     - Allows users to see their current bookings.
+     - Allows users to see all the booking dates for a current spot.
+
+   - Delete:
+
+     - Delete an existing booking. 
+  
