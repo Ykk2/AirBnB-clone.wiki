@@ -56,4 +56,12 @@
    - Delete:
 
      - Delete an existing booking. 
+
+# Feature 4: Geolocation
+
+     - Uses Google Geo API and Google Maps to show general location of the current spot.
+
+# Feature 5: Search
+
+     - Filters PostgreSQL database based on user input and returns data within a search dropdown.
   
